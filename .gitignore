@@ -1,0 +1,13 @@
+# Pinokio clones the TripoSR app here at install time
+app/
+
+# Generated during install / run
+cache/
+logs/
+requirements.nomcubes.txt
+
+# Local editor / agent state
+.vscode/
+.cortex/
+.cora/
+.vibecoding/
